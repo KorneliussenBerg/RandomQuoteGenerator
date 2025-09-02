@@ -1,0 +1,4 @@
+
+python -m PyInstaller --onefile --noconsole --add-data "quotes.txt;." app.py
+
+Code to create app^
